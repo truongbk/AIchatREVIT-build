@@ -362,3 +362,4 @@ jobs:
             Remove-Item -LiteralPath $work -Recurse -Force -ErrorAction SilentlyContinue
             Write-Host "== SIGNTEST cleanup: test certificate removed: $(-not (Test-Path -LiteralPath $work))"
           }
+# build
